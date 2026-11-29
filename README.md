@@ -24,6 +24,7 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0007-reverse-integer) |
+| [0509-fibonacci-number](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/1248-count-number-of-nice-subarrays) |
 ## Hash Table
 |  |
@@ -42,6 +43,7 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 | [0042-trapping-rain-water](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -102,4 +104,12 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0239-sliding-window-maximum) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
