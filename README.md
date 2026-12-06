@@ -24,6 +24,7 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0007-reverse-integer) |
+| [0043-multiply-strings](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0043-multiply-strings) |
 | [0070-climbing-stairs](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/1248-count-number-of-nice-subarrays) |
@@ -68,6 +69,7 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 ## String
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0043-multiply-strings) |
 | [0392-is-subsequence](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0567-permutation-in-string) |
@@ -115,4 +117,8 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 | ------- |
 | [0070-climbing-stairs](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0509-fibonacci-number) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
