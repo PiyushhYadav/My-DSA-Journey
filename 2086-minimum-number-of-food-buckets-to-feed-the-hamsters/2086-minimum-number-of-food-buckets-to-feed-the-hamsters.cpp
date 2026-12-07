@@ -10,7 +10,8 @@ public:
                     continue;//move to next iteration
                 }
                 
-                if(i+1<n && hamsters[i+1]=='.'){//place bucket and checking on RHS if empty or not
+                //not fed
+                else if(i+1<n && hamsters[i+1]=='.'){//place bucket and checking on RHS if empty or not
                     hamsters[i+1]='B';
                     count++;
                 }
