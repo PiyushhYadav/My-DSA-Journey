@@ -47,6 +47,7 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0509-fibonacci-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -73,11 +74,13 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 | [0392-is-subsequence](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0567-permutation-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0011-container-with-most-water) |
 | [0611-valid-triangle-number](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0611-valid-triangle-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
 |  |
 | ------- |
