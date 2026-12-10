@@ -5,6 +5,7 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0042-trapping-rain-water) |
@@ -75,6 +76,7 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0014-longest-common-prefix) |
 | [0043-multiply-strings](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0043-multiply-strings) |
 | [0392-is-subsequence](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -129,4 +131,8 @@ A collection of LeetCode problems I've solved, along with their C++ solutions.
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0043-multiply-strings) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/PiyushhYadav/My-DSA-Journey/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
